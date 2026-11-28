@@ -2,9 +2,7 @@
 
 **Repo:** [ha-remote-comfort](https://github.com/Bruiserbaum/ha-remote-comfort)
 
-[![Open your Home Assistant instance and open this repository in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Bruiserbaum&repository=ha-remote-comfort&category=integration)
-
-> **Installing:** add `https://github.com/Bruiserbaum/ha-remote-comfort` in HACS (type **Integration**), or use the button above. This page is only the design notes, so HACS can't install from this link.
+> **Installing:** in Home Assistant, go to **Settings → Marketplace → Add from link**, paste `https://github.com/Bruiserbaum/ha-remote-comfort`, and choose type **Integration**. Then download **Remote Comfort** from the Marketplace and restart. This page is only the design notes, so the Marketplace can't install from this link.
 
 ## Problem
 
