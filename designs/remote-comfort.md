@@ -2,6 +2,10 @@
 
 **Repo:** [ha-remote-comfort](https://github.com/Bruiserbaum/ha-remote-comfort)
 
+[![Open your Home Assistant instance and open this repository in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Bruiserbaum&repository=ha-remote-comfort&category=integration)
+
+> **Installing:** add `https://github.com/Bruiserbaum/ha-remote-comfort` in HACS (type **Integration**), or use the button above. This page is only the design notes, so HACS can't install from this link.
+
 ## Problem
 
 I'm not always home, and the days I am aren't fixed. The thermostat's own schedule can't tell a remote day from an office day. It doesn't look at the forecast, and with one HVAC unit feeding upstairs and downstairs zones, the upstairs bakes on hot afternoons while downstairs is already cold.

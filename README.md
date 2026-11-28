@@ -19,7 +19,7 @@ designs/        One page per design: the problem, the approach, my setup
 
 **Blueprints** live here. To import one, open it on GitHub, copy the URL, and use *Settings → Automations & scenes → Blueprints → Import blueprint*.
 
-**Integrations** each get their own repo (`ha-<name>`). HACS only allows one integration per repository, and a separate repo gives each one its own releases and issues. They're listed in the catalog above.
+**Integrations** each get their own repo (`ha-<name>`). To install one, add **that repo's** link to HACS, or use its "Open in HACS" button. A link to this repo (or to a page in it) won't work, because BaumHome holds only docs and blueprints. HACS only allows one integration per repository, and a separate repo gives each one its own releases and issues. They're listed in the catalog above.
 
 ## Rule of thumb: blueprint or integration?
 
