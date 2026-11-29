@@ -8,6 +8,7 @@ My Home Assistant designs: the things I customize for my own home, packaged so a
 |---|---|---|---|
 | **Remote Comfort** | Integration | HVAC control built around remote days, office days, sleep, the weather forecast, and zone balancing on a shared HVAC unit. | [ha-remote-comfort](https://github.com/Bruiserbaum/ha-remote-comfort) · [design notes](designs/remote-comfort.md) |
 | **Day & Night Lighting** | Integration | Dim, warm lights at night and bright white by day; motion sensors light the way at night and switch back off; "good night" / "good morning" by voice; a TV sleep timer. | [ha-day-night-lighting](https://github.com/Bruiserbaum/ha-day-night-lighting) · [design notes](designs/day-night-lighting.md) |
+| **Sound & Notifications** | Integration | Whole-house announcements by voice ("announce …"), door and Frigate camera alerts on speakers and phones, and music throughout the house via Music Assistant. | [ha-sound-notifications](https://github.com/Bruiserbaum/ha-sound-notifications) · [design notes](designs/sound-notifications.md) |
 
 ## Layout
 
