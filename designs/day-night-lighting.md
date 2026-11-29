@@ -14,6 +14,7 @@ Getting up at night means full-brightness white light in your face, or stumbling
 - **Good night / good morning.** Said to Assist, pressed as a button, or at a set time. Saying it early switches straight away.
 - **Motion night-lights by zone.** Each zone is a set of motion sensors and the lights they turn on, for example the first floor, or upstairs except the main bedroom. Lights go off 45 minutes after the last motion, so nothing stays on all night.
 - **Bedroom zones are day-only.** Motion lights a bedroom in the day, but never at night while someone's sleeping.
+- **Light sensors per zone.** An optional lux sensor per motion zone: if the room is already bright, motion leaves the lights off. If it gets dark while someone's there, they come on.
 - **Never-touch list** for lights nothing should ever change.
 - **Fix lights as they come on.** At night, a light switched on by hand is pulled down to the night look. In the day, one that comes back still dim from last night is brightened. Scenes are left alone.
 - **TV sleep timer.** An hour after good night, any TV still on is switched off.
