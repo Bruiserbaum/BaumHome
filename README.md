@@ -9,6 +9,9 @@ My Home Assistant designs: the things I customize for my own home, packaged so a
 | **Remote Comfort** | Integration | HVAC control built around remote days, office days, sleep, the weather forecast, and zone balancing on a shared HVAC unit. | [ha-remote-comfort](https://github.com/Bruiserbaum/ha-remote-comfort) · [design notes](designs/remote-comfort.md) |
 | **Day & Night Lighting** | Integration | Dim, warm lights at night and bright white by day; motion sensors light the way at night and switch back off; "good night" / "good morning" by voice; a TV sleep timer. | [ha-day-night-lighting](https://github.com/Bruiserbaum/ha-day-night-lighting) · [design notes](designs/day-night-lighting.md) |
 | **Sound & Notifications** | Integration | Whole-house announcements by voice ("announce …"), door and Frigate camera alerts on speakers and phones, and music throughout the house via Music Assistant. | [ha-sound-notifications](https://github.com/Bruiserbaum/ha-sound-notifications) · [design notes](designs/sound-notifications.md) |
+| **Switch Control** | Integration | Label Zigbee button switches (ZHA or Zigbee2MQTT) and their buttons, and set single / double / hold actions per button. | [ha-switch-control](https://github.com/Bruiserbaum/ha-switch-control) · [design notes](designs/switch-control.md) |
+| **Garage Gym** | Integration | Garage heater with freeze protection, an overheat cutoff and automatic warm-up before workouts; timers for an ice bath pump, sauna and more. | [ha-garage-gym](https://github.com/Bruiserbaum/ha-garage-gym) · [design notes](designs/garage-gym.md) |
+| **Security Control** | Integration | Motion and Frigate sensors answered by alarm mode (Alarmo): phone notices, spoken alerts in the bedroom, red lights, camera on a display, or the alarm. | [ha-security-control](https://github.com/Bruiserbaum/ha-security-control) · [design notes](designs/security-control.md) |
 
 ## Layout
 
