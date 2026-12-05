@@ -12,6 +12,7 @@ My Home Assistant designs: the things I customize for my own home, packaged so a
 | **Switch Control** | Integration | Label Zigbee button switches (ZHA or Zigbee2MQTT) and their buttons, and set single / double / hold actions per button. | [ha-switch-control](https://github.com/Bruiserbaum/ha-switch-control) · [design notes](designs/switch-control.md) |
 | **Garage Gym** | Integration | Garage heater with freeze protection, an overheat cutoff and automatic warm-up before workouts; timers for an ice bath pump, sauna and more. | [ha-garage-gym](https://github.com/Bruiserbaum/ha-garage-gym) · [design notes](designs/garage-gym.md) |
 | **Security Control** | Integration | Motion and Frigate sensors answered by alarm mode (Alarmo): phone notices, spoken alerts in the bedroom, red lights, camera on a display, or the alarm. | [ha-security-control](https://github.com/Bruiserbaum/ha-security-control) · [design notes](designs/security-control.md) |
+| **Safe Updates** | Integration | Installs Home Assistant updates (add-ons, Marketplace integrations, Core, OS) in a nightly window, never without a backup from the last 48 hours, and makes one first if needed. | [ha-safe-updates](https://github.com/Bruiserbaum/ha-safe-updates) · [design notes](designs/safe-updates.md) |
 
 ## Layout
 
